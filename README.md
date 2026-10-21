@@ -1,11 +1,9 @@
 ## professional dumbass!
 
-I am a programmer who mainly works with Roblox. I also like to do backend development sometimes
+hi :) i make things on roblox, i don't open source too many things that matter, any projects that may matter to some people i list below:
 
-Most of my stuff is private, however, I will sometimes open source modules I create
+check out [react-luau doctor](https://github.com/ColRealPro/react-luau-doctor) if you use react-luau for your codebases and want static analysis that can help you improve your react code.
 
-## Stats
+..yeah thats it lol but i mean its a cool tool, other things you find in my public repos aren't maintained or aren't worth using
 
-![ColRealPro's github stats](https://github-readme-stats-lyart-eight-90.vercel.app/api?username=ColRealPro&count_private=true&show_icons=true&theme=dark)
-
-[![Top Langs](https://github-readme-stats-lyart-eight-90.vercel.app/api/top-langs/?username=ColRealPro&count_private=true&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+https://github.com/user-attachments/assets/d62c26f1-6a91-4a5a-bd4d-ec64ae37a0e9
